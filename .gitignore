@@ -1,16 +1,36 @@
 .venv/
 venv/
 env/
-.idea/
 
 __pycache__/
 *.py[cod]
 *$py.class
 
+.idea/
+.vscode/
+
 .env
+.env.*
+!.env.example
+
+cache_v2.json
+progress_v2.json
+knowledge.json
+
+ObsidianVault/
+ObsidianVault_v2/
+
+*.docx
+*.doc
 
 *.log
-*.tmp
+logs/
 
-my_notes.docx
-ObsidianVault/
+*.tmp
+*.temp
+*.bak
+*.swp
+
+.DS_Store
+Thumbs.db
+Desktop.ini
