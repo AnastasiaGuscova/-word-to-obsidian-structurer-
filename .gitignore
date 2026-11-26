@@ -1,0 +1,16 @@
+.venv/
+venv/
+env/
+.idea/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.env
+
+*.log
+*.tmp
+
+my_notes.docx
+ObsidianVault/
